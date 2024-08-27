@@ -1,0 +1,2 @@
+Welcome to the NET-215 wiki!
+ALL LABS AND CLASS NOTES WILL BE SAVED HERE!!!!!
