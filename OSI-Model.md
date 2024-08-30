@@ -1,4 +1,3 @@
-# **_OSI Model_**
 
 **Layer 7, Application**
 Application
