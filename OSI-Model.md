@@ -5,6 +5,7 @@ Layer
 > Provides network services directly to
 user applications like web browsers and
 email programs.
+
 > HTTP (Web browsing), SMTP (Email)
 
 **Layer 6 ,Presentation**
@@ -14,6 +15,7 @@ Layer
 formats and network formats, handles
 encryption, compression, and
 translation.
+
 HTTPS (Data encryption), ZIP (Data
 > compression)
 
