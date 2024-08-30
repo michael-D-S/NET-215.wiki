@@ -1,6 +1,4 @@
 # **_OSI Model_**
-## Breakdown of OSI Reference Model
-### 
 
 **Layer 7, Application**
 Application
