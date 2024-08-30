@@ -36,7 +36,7 @@ and reassembly.
 TCP (Reliable data delivery), UDP
 > (Faster, less reliable delivery)
 
-**Layer 3 ,Network **
+**Layer 3 ,Network**
 Network Layer
 > Determines the best path for data to
 travel across networks, handles IP
