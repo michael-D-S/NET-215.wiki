@@ -4,7 +4,7 @@
 user applications like web browsers and
 email programs.
 
-* HTTP (Web browsing), SMTP (Email)
+* HTTP (Web browsing), SMTP (Email), DNS
 
 **`Layer 6 ,Presentation`**
 * Translates data between application
